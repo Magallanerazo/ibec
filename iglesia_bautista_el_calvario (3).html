@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iglesia Bautista El Calvario | Bienvenidos a Casa</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        church: {
+                            50: '#f0f7ff',
+                            100: '#e0effe',
+                            200: '#b9defe',
+                            600: '#258bf5',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                            950: '#0f172a'
+                        },
+                        accent: {
+                            amber: '#f59e0b',
+                            gold: '#d97706'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Google Fonts - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome para los Iconos de Redes Sociales -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom smooth transition for carousel slides */
+        .carousel-item {
+            transition: opacity 0.8s ease-in-out;
+        }
+        /* Prevent scroll bar flash during animations */
+        html {
+            overflow-x: hidden;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 flex flex-col min-h-screen">
+
+    <!-- Top Bar para datos rápidos -->
+    <div class="bg-church-950 text-slate-300 py-2 px-4 text-xs">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <span class="flex items-center gap-1.5">
+                <i class="fa-solid fa-location-dot text-accent-amber"></i> Calle Central #123, Ciudad de la Fe
+            </span>
+            <div class="flex items-center gap-4">
+                <span class="flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-accent-amber"></i> +1 (555) 019-2834
+                </span>
+                <span class="hidden md:inline-block">|</span>
+                <span class="hidden md:inline-block">"Jesús es el camino, la verdad y la vida"</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Encabezado y Navegación Principal -->
+    <header class="bg-church-900 text-white sticky top-0 z-50 shadow-lg backdrop-blur-md bg-opacity-95">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            
+            <!-- Logo / Nombre de la Iglesia -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-accent-amber bg-black flex items-center justify-center shadow-md transition-transform group-hover:scale-105">
+                    <img src="Logo Iglesia 7.jpg" alt="Logo Iglesia Bautista El Calvario" class="w-full h-full object-cover" onerror="this.src='https://i.imgur.com/sCKVTc4.jpeg'">
+                </div>
+                <div>
+                    <h1 class="text-lg md:text-2xl font-extrabold tracking-tight group-hover:text-blue-100 transition">
+                        IB <span class="text-accent-amber">El Calvario</span>
+                    </h1>
+                    <p class="text-[10px] uppercase tracking-widest text-blue-200">Iglesia Bautista</p>
+                </div>
+            </a>
+
+            <!-- Navegación Escritorio -->
+            <nav class="hidden md:flex items-center gap-8 font-medium">
+                <a href="#inicio" class="hover:text-accent-amber transition-colors relative after:content-[''] after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-0.5 after:bg-accent-amber hover:after:w-full after:transition-all">Inicio</a>
+                <a href="#servicios" class="hover:text-accent-amber transition-colors relative after:content-[''] after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-0.5 after:bg-accent-amber hover:after:w-full after:transition-all">Horarios</a>
+                <a href="#ministerios" class="hover:text-accent-amber transition-colors relative after:content-[''] after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-0.5 after:bg-accent-amber hover:after:w-full after:transition-all">Ministerios</a>
+                <a href="#contacto" class="hover:text-accent-amber transition-colors relative after:content-[''] after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-0.5 after:bg-accent-amber hover:after:w-full after:transition-all">Contacto</a>
+            </nav>
+
+            <!-- Redes Sociales y Botón Menú Móvil -->
+            <div class="flex items-center gap-4">
+                <!-- Enlaces de Redes Sociales (Sección 1 de Planificación) -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-full bg-church-800 flex items-center justify-center text-white hover:bg-blue-600 transition hover:-translate-y-0.5 shadow" title="Síguenos en Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.youtube.com/@ib_el_calvario" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-full bg-church-800 flex items-center justify-center text-white hover:bg-red-600 transition hover:-translate-y-0.5 shadow" title="Míranos en YouTube">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                    <a href="https://www.instagram.com/ib_el_calvario" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-full bg-church-800 flex items-center justify-center text-white hover:bg-pink-600 transition hover:-translate-y-0.5 shadow" title="Síguenos en Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@ib_el_calvario" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-full bg-church-800 flex items-center justify-center text-white hover:bg-black transition hover:-translate-y-0.5 shadow" title="Síguenos en TikTok">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                    <a href="https://wa.me/+584125218718" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-full bg-church-800 flex items-center justify-center text-white hover:bg-green-500 transition hover:-translate-y-0.5 shadow" title="Escríbenos por WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+
+                <!-- Botón Menú Móvil -->
+                <button id="mobileMenuBtn" class="md:hidden p-2 text-white hover:text-accent-amber focus:outline-none" aria-label="Abrir Menú">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menú Móvil Desplegable -->
+        <div id="mobileMenu" class="hidden md:hidden bg-church-950 border-t border-church-800 transition-all duration-300">
+            <div class="px-6 py-4 flex flex-col gap-4">
+                <a href="#inicio" class="mobile-link text-white hover:text-accent-amber text-lg py-1 border-b border-church-900">Inicio</a>
+                <a href="#servicios" class="mobile-link text-white hover:text-accent-amber text-lg py-1 border-b border-church-900">Horarios de Servicios</a>
+                <a href="#ministerios" class="mobile-link text-white hover:text-accent-amber text-lg py-1 border-b border-church-900">Nuestros Ministerios</a>
+                <a href="#contacto" class="mobile-link text-white hover:text-accent-amber text-lg py-1">Contáctanos</a>
+                
+                <div class="pt-4 border-t border-church-800 flex justify-center gap-6 text-xl">
+                    <a href="https://facebook.com" class="text-slate-300 hover:text-blue-500"><i class="fab fa-facebook"></i></a>
+                    <a href="https://youtube.com" class="text-slate-300 hover:text-red-500"><i class="fab fa-youtube"></i></a>
+                    <a href="https://instagram.com" class="text-slate-300 hover:text-pink-500"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/15550192834" class="text-slate-300 hover:text-green-500"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    </header>
+
+    <main class="flex-grow">
+        <!-- Sección Inicio & Carrusel de Anuncios -->
+        <section id="inicio" class="max-w-6xl mx-auto my-8 px-4">
+            <!-- Mensaje de Bienvenida Principal -->
+            <div class="text-center mb-8">
+                <h2 class="text-3xl md:text-5xl font-extrabold text-church-900 tracking-tight">Bienvenido a Casa</h2>
+                <div class="w-24 h-1.5 bg-accent-amber mx-auto mt-4 rounded-full"></div>
+                <p class="text-slate-600 mt-4 max-w-2xl mx-auto text-base md:text-lg italic">
+                    "Mirad cuán bueno y cuán delicioso es habitar los hermanos juntos en armonía." <br class="hidden sm:inline"> — Salmo 133:1
+                </p>
+            </div>
+
+            <!-- Carrusel Interactivo de Versículos/Anuncios -->
+            <div class="relative bg-church-950 rounded-2xl overflow-hidden shadow-2xl h-[300px] sm:h-[400px] group">
+                
+                <!-- Slide 1 -->
+                <div class="carousel-item absolute inset-0 opacity-100 flex items-center justify-center transition-opacity duration-1000 ease-in-out">
+                    <div class="absolute inset-0 bg-gradient-to-r from-blue-900/90 to-church-950/95 z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1544427920-c49ccfb85579?auto=format&fit=crop&q=80&w=1200" alt="Comunidad" class="absolute inset-0 w-full h-full object-cover" onerror="this.src='https://placehold.co/1200x400/1e3a8a/ffffff?text=Bienvenidos+a+Casa'">
+                    <div class="relative z-20 text-center px-6 max-w-3xl">
+                        <span class="bg-accent-amber text-church-950 text-xs font-bold uppercase px-3 py-1 rounded-full tracking-wider mb-4 inline-block">Próximo Domingo</span>
+                        <h3 class="text-2xl sm:text-4xl font-extrabold text-white leading-tight">Acompáñanos a Glorificar a Dios</h3>
+                        <p class="text-slate-200 mt-3 text-sm sm:text-base">Te esperamos en nuestra celebración principal con alabanzas y la exposición expositiva de la Palabra.</p>
+                        <a href="#servicios" class="inline-block mt-6 bg-accent-amber hover:bg-amber-500 text-church-950 font-bold px-6 py-2.5 rounded-lg transition transform hover:scale-105 shadow-lg text-sm">Ver Horarios</a>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item absolute inset-0 opacity-0 flex items-center justify-center transition-opacity duration-1000 ease-in-out">
+                    <div class="absolute inset-0 bg-gradient-to-r from-church-950/95 to-slate-900/90 z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1504052434569-70ad5836ab65?auto=format&fit=crop&q=80&w=1200" alt="Biblia abierta" class="absolute inset-0 w-full h-full object-cover" onerror="this.src='https://placehold.co/1200x400/0f172a/ffffff?text=Estudio+Biblico'">
+                    <div class="relative z-20 text-center px-6 max-w-3xl">
+                        <span class="bg-blue-600 text-white text-xs font-bold uppercase px-3 py-1 rounded-full tracking-wider mb-4 inline-block">Miércoles de Crecimiento</span>
+                        <h3 class="text-2xl sm:text-4xl font-extrabold text-white leading-tight">Estudio Bíblico y Oración</h3>
+                        <p class="text-slate-200 mt-3 text-sm sm:text-base">Profundicemos en las Escrituras a mitad de semana. Trae tu biblia y un corazón dispuesto.</p>
+                        <a href="#servicios" class="inline-block mt-6 bg-blue-600 hover:bg-blue-700 text-white font-bold px-6 py-2.5 rounded-lg transition transform hover:scale-105 shadow-lg text-sm">Estudios Recientes</a>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-item absolute inset-0 opacity-0 flex items-center justify-center transition-opacity duration-1000 ease-in-out">
+                    <div class="absolute inset-0 bg-gradient-to-r from-teal-900/80 to-church-950/95 z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&q=80&w=1200" alt="Gente unida" class="absolute inset-0 w-full h-full object-cover" onerror="this.src='https://placehold.co/1200x400/134e4a/ffffff?text=Vida+Familiar'">
+                    <div class="relative z-20 text-center px-6 max-w-3xl">
+                        <span class="bg-emerald-500 text-church-950 text-xs font-bold uppercase px-3 py-1 rounded-full tracking-wider mb-4 inline-block">Espíritu de Comunidad</span>
+                        <h3 class="text-2xl sm:text-4xl font-extrabold text-white leading-tight">Una Iglesia con Base en la Gracia</h3>
+                        <p class="text-slate-200 mt-3 text-sm sm:text-base">Diseñados para amarnos y apoyarnos unos a otros. Encuentra un ministerio adecuado para tu familia.</p>
+                        <a href="#ministerios" class="inline-block mt-6 bg-emerald-500 hover:bg-emerald-600 text-church-950 font-bold px-6 py-2.5 rounded-lg transition transform hover:scale-105 shadow-lg text-sm">Ver Ministerios</a>
+                    </div>
+                </div>
+
+                <!-- Controles del Carrusel -->
+                <button id="carouselPrev" class="absolute left-4 top-1/2 -translate-y-1/2 z-30 w-10 h-10 sm:w-12 sm:h-12 bg-black/40 hover:bg-black/60 text-white rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 focus:outline-none">
+                    <i class="fa-solid fa-chevron-left text-lg"></i>
+                </button>
+                <button id="carouselNext" class="absolute right-4 top-1/2 -translate-y-1/2 z-30 w-10 h-10 sm:w-12 sm:h-12 bg-black/40 hover:bg-black/60 text-white rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 focus:outline-none">
+                    <i class="fa-solid fa-chevron-right text-lg"></i>
+                </button>
+
+                <!-- Indicadores de Posición -->
+                <div class="absolute bottom-4 left-1/2 -translate-x-1/2 z-30 flex gap-2">
+                    <button class="carousel-dot w-2.5 h-2.5 rounded-full bg-white transition-all opacity-100" data-slide="0"></button>
+                    <button class="carousel-dot w-2.5 h-2.5 rounded-full bg-white transition-all opacity-50" data-slide="1"></button>
+                    <button class="carousel-dot w-2.5 h-2.5 rounded-full bg-white transition-all opacity-50" data-slide="2"></button>
+                </div>
+            </div>
+            
+            <!-- Mensaje instructivo de Canva opcional de fondo -->
+            <div class="mt-4 p-4 bg-slate-100 rounded-xl border border-dashed border-slate-300 flex items-center justify-between text-xs sm:text-sm text-slate-500">
+                <span class="flex items-center gap-2"><i class="fa-brands fa-canva text-blue-500 text-lg"></i> ¿Creaste banners en Canva? Reemplaza el link en la etiqueta <code>&lt;img&gt;</code> de cada Slide en el código.</span>
+            </div>
+        </section>
+
+        <!-- Declaración de Misión y Visión Corta -->
+        <section class="max-w-6xl mx-auto py-8 px-4 grid md:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition border border-slate-100 text-center">
+                <div class="w-12 h-12 bg-blue-100 text-blue-900 rounded-2xl flex items-center justify-center mx-auto mb-4 text-xl font-bold">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+                <h4 class="text-lg font-bold text-church-950 mb-2">Sana Doctrina</h4>
+                <p class="text-slate-600 text-sm">Predicamos fielmente las Sagradas Escrituras, creyendo en su total inerrancia e inspiración divina para guiar al creyente.</p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition border border-slate-100 text-center">
+                <div class="w-12 h-12 bg-amber-100 text-accent-gold rounded-2xl flex items-center justify-center mx-auto mb-4 text-xl font-bold">
+                    <i class="fa-solid fa-handshake-angle"></i>
+                </div>
+                <h4 class="text-lg font-bold text-church-950 mb-2">Comunión Fraternal</h4>
+                <p class="text-slate-600 text-sm">Somos una familia unida por la gracia de Dios. Un lugar donde todos se cuidan, se apoyan y crecen espiritualmente.</p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition border border-slate-100 text-center">
+                <div class="w-12 h-12 bg-emerald-100 text-emerald-700 rounded-2xl flex items-center justify-center mx-auto mb-4 text-xl font-bold">
+                    <i class="fa-solid fa-share-nodes"></i>
+                </div>
+                <h4 class="text-lg font-bold text-church-950 mb-2">Evangelismo Activo</h4>
+                <p class="text-slate-600 text-sm">Cumplimos con la Gran Comisión, compartiendo el mensaje de salvación y esperanza a nuestra comunidad y naciones.</p>
+            </div>
+        </section>
+
+        <!-- Sección Horarios de Servicios (Sección 3 de Planificación) -->
+        <section id="servicios" class="bg-church-900 text-white py-16 scroll-mt-16">
+            <div class="max-w-6xl mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h3 class="text-2xl md:text-4xl font-extrabold">Horarios de Servicios</h3>
+                    <p class="text-blue-200 mt-2">Ven con toda tu familia a buscar el rostro de Dios</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <!-- Domingo -->
+                    <div class="bg-church-800 rounded-2xl p-8 border-l-8 border-accent-amber shadow-lg relative overflow-hidden group hover:scale-[1.02] transition duration-300">
+                        <div class="absolute right-6 top-6 text-church-900/40 text-7xl font-bold font-sans select-none">DOM</div>
+                        <div class="flex items-center gap-3.5 mb-4 relative z-10">
+                            <div class="w-12 h-12 rounded-xl bg-accent-amber/20 text-accent-amber flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-sun"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold">Domingos</h4>
+                                <span class="bg-accent-amber text-church-950 text-[10px] font-extrabold px-2 py-0.5 rounded-full uppercase tracking-wider">Escuela y Culto Dominical</span>
+                            </div>
+                        </div>
+                        <p class="text-3xl font-extrabold text-accent-amber mb-2 relative z-10">9:00 AM</p>
+                        <p class="text-blue-100 font-medium mb-3 relative z-10">Culto Principal y Escuela Dominical para todas las edades</p>
+                        <p class="text-xs text-slate-300">Ofrecemos cuidado de niños calificado en un ambiente bíblico y seguro.</p>
+                    </div>
+
+                    <!-- Miércoles -->
+                    <div class="bg-church-800 rounded-2xl p-8 border-l-8 border-blue-400 shadow-lg relative overflow-hidden group hover:scale-[1.02] transition duration-300">
+                        <div class="absolute right-6 top-6 text-church-900/40 text-7xl font-bold font-sans select-none">MIE</div>
+                        <div class="flex items-center gap-3.5 mb-4 relative z-10">
+                            <div class="w-12 h-12 rounded-xl bg-blue-400/20 text-blue-400 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-moon"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold">Miércoles</h4>
+                                <span class="bg-blue-400 text-church-950 text-[10px] font-extrabold px-2 py-0.5 rounded-full uppercase tracking-wider">Culto de Oración y Estudio</span>
+                            </div>
+                        </div>
+                        <p class="text-3xl font-extrabold text-blue-400 mb-2 relative z-10">06:00 PM</p>
+                        <p class="text-blue-100 font-medium mb-3 relative z-10">Estudio Bíblico y Reunión de Oración Congregacional</p>
+                        <p class="text-xs text-slate-300">Un oasis a mitad de semana para fortalecer tu fe y elevar peticiones.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Ministerios (Agregando Estructura de Gran Iglesia) -->
+        <section id="ministerios" class="max-w-6xl mx-auto py-16 px-4 scroll-mt-16">
+            <div class="text-center mb-12">
+                <h3 class="text-2xl md:text-4xl font-extrabold text-church-900">Nuestros Ministerios</h3>
+                <p class="text-slate-600 mt-2">Un lugar para que cada miembro de tu hogar crezca sanamente</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Niños -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&q=80&w=300" alt="Niños" class="h-40 w-full object-cover" onerror="this.src='https://placehold.co/300x160/2563eb/ffffff?text=Ministerio+Niños'">
+                    <div class="p-5">
+                        <h4 class="text-lg font-bold text-church-950">Calvario Kids</h4>
+                        <p class="text-slate-500 text-xs mt-1">Sábados 10:00 AM</p>
+                        <p class="text-slate-600 text-sm mt-3">Enseñanza dinámica de historias bíblicas, juegos sanos y memorización.</p>
+                    </div>
+                </div>
+
+                <!-- Jóvenes -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&q=80&w=300" alt="Jóvenes" class="h-40 w-full object-cover" onerror="this.src='https://placehold.co/300x160/10b981/ffffff?text=Ministerio+Jovenes'">
+                    <div class="p-5">
+                        <h4 class="text-lg font-bold text-church-950">Jóvenes de Valor</h4>
+                        <p class="text-slate-500 text-xs mt-1">Sábados 6:00 PM</p>
+                        <p class="text-slate-600 text-sm mt-3">Comunidad de jóvenes buscando honrar a Cristo en medio de su generación.</p>
+                    </div>
+                </div>
+
+                <!-- Damas -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=300" alt="Damas" class="h-40 w-full object-cover" onerror="this.src='https://placehold.co/300x160/ec4899/ffffff?text=Damas'">
+                    <div class="p-5">
+                        <h4 class="text-lg font-bold text-church-950">Sociedad de Damas</h4>
+                        <p class="text-slate-500 text-xs mt-1">Primer Sábado 4:00 PM</p>
+                        <p class="text-slate-600 text-sm mt-3">Reunión de edificación mutua, estudio bíblico especializado y servicio.</p>
+                    </div>
+                </div>
+
+                <!-- Varones -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=300" alt="Varones" class="h-40 w-full object-cover" onerror="this.src='https://placehold.co/300x160/475569/ffffff?text=Varones'">
+                    <div class="p-5">
+                        <h4 class="text-lg font-bold text-church-950">Hombres de Fe</h4>
+                        <p class="text-slate-500 text-xs mt-1">Sábado Quincenal 7:00 AM</p>
+                        <p class="text-slate-600 text-sm mt-3">Desayuno y discipulado bíblico para asumir el liderazgo espiritual de la familia.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Contacto (Sección 4 de Planificación) -->
+        <section id="contacto" class="bg-slate-100 py-16 scroll-mt-16">
+            <div class="max-w-6xl mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h3 class="text-2xl md:text-4xl font-extrabold text-church-900">Contáctanos</h3>
+                    <p class="text-slate-600 mt-2">¿Tienes una petición de oración o deseas recibir una visita? Háznoslo saber.</p>
+                </div>
+
+                <div class="grid lg:grid-cols-12 gap-8 items-start max-w-5xl mx-auto">
+                    <!-- Datos de contacto & Mapa Simulado -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                            <h4 class="text-lg font-bold text-church-950 mb-4">Información de la Iglesia</h4>
+                            
+                            <div class="space-y-4 text-sm">
+                                <div class="flex gap-3">
+                                    <div class="text-accent-gold mt-1"><i class="fa-solid fa-map-location-dot"></i></div>
+                                    <div>
+                                        <p class="font-semibold text-church-950">Ubicación de la Iglesia</p>
+                                        <p class="text-slate-600">Calle 31, con Avenida 51, diagonal a Malariología Bella Vista 2, Acarigua</p>
+                                    </div>
+                                </div>
+
+                                <!-- Sección de Estacionamiento añadida según solicitud -->
+                                <div class="flex gap-3">
+                                    <div class="text-accent-gold mt-1"><i class="fa-solid fa-square-parking"></i></div>
+                                    <div>
+                                        <p class="font-semibold text-church-950">Ubicación del Estacionamiento</p>
+                                        <p class="text-slate-600">Calle 30 con Avenida 51, Bella Vista 2, Acarigua</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex gap-3">
+                                    <div class="text-accent-gold mt-1"><i class="fa-solid fa-envelope"></i></div>
+                                    <div>
+                                        <p class="font-semibold text-church-950">Correo Electrónico</p>
+                                        <p class="text-slate-600">contacto@ibcalvario.org</p>
+                                    </div>
+                                </div>
+
+                                <div class="flex gap-3">
+                                    <div class="text-accent-gold mt-1"><i class="fa-solid fa-clock"></i></div>
+                                    <div>
+                                        <p class="font-semibold text-church-950">Atención Pastoral</p>
+                                        <p class="text-slate-600">Martes a Viernes: 9:00 AM - 1:00 PM</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mapa decorativo/simulado usando SVG o diseño limpio -->
+                        <div class="bg-church-950 rounded-2xl p-6 text-white overflow-hidden shadow-md h-56 flex flex-col justify-between relative group">
+                            <div class="absolute inset-0 bg-[radial-gradient(#334155_1px,transparent_1px)] [background-size:16px_16px] opacity-40"></div>
+                            <!-- Dibujo de un mapa de coordenadas ficticio -->
+                            <div class="relative z-10">
+                                <span class="bg-accent-amber text-church-950 text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-widest">Encuéntranos</span>
+                                <h5 class="font-bold text-lg mt-2">Nuestra Ubicación Geográfica</h5>
+                                <p class="text-xs text-slate-300">Estamos ubicados en la zona céntrica, de fácil acceso y amplio estacionamiento.</p>
+                            </div>
+                            
+                            <div class="relative z-10 flex justify-between items-center bg-church-900/80 p-3 rounded-xl border border-church-800">
+                                <span class="text-xs text-slate-200">¿Usas Google Maps?</span>
+                                <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="bg-accent-amber hover:bg-amber-500 text-church-950 font-bold px-3 py-1.5 rounded-lg text-xs transition flex items-center gap-1.5 shadow">
+                                    <i class="fa-solid fa-map-pin"></i> Abrir Mapa
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Formulario de Contacto -->
+                    <div class="lg:col-span-7 bg-white p-8 rounded-2xl shadow-md border border-slate-200">
+                        <form id="contactForm" class="space-y-4">
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1" for="name">Nombre Completo *</label>
+                                    <input type="text" id="name" required placeholder="Ej. Juan Pérez" class="w-full p-3 border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-church-800 bg-slate-50 text-slate-800 transition">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1" for="contact_info">Correo o Teléfono *</label>
+                                    <input type="text" id="contact_info" required placeholder="Ej. juan@ejemplo.com" class="w-full p-3 border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-church-800 bg-slate-50 text-slate-800 transition">
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1" for="subject">¿Cuál es el motivo de tu mensaje? *</label>
+                                <select id="subject" class="w-full p-3 border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-church-800 bg-slate-50 text-slate-800 transition">
+                                    <option value="oracion">Necesito petición de oración</option>
+                                    <option value="informacion">Pedir información general</option>
+                                    <option value="visita">Solicitar visita pastoral</option>
+                                    <option value="otro">Otros motivos</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1" for="message">Mensaje / Petición *</label>
+                                <textarea id="message" required placeholder="Escribe aquí tu petición detallada de oración o mensaje..." class="w-full p-3 border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-church-800 bg-slate-50 text-slate-800 transition h-32 resize-none"></textarea>
+                            </div>
+
+                            <!-- Notificación de Éxito Embebida en lugar de un Alert -->
+                            <div id="formFeedback" class="hidden p-4 rounded-xl text-sm font-medium transition duration-300"></div>
+
+                            <button type="submit" class="w-full bg-church-800 hover:bg-church-900 text-white py-3.5 rounded-xl font-bold transition shadow-md flex items-center justify-center gap-2 cursor-pointer">
+                                <i class="fa-solid fa-paper-plane"></i> Enviar Mensaje Directo
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de Página -->
+    <footer class="bg-church-950 text-slate-400 border-t border-slate-900">
+        <div class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-3 gap-8">
+            <div>
+                <h4 class="text-white font-bold text-lg mb-4 flex items-center gap-3">
+                    <img src="Logo Iglesia 7.jpg" alt="Logo El Calvario" class="w-8 h-8 rounded-full border border-accent-amber bg-black object-cover inline-block" onerror="this.src='https://placehold.co/50x50/000000/ffffff?text=IBEC'">
+                    Iglesia El Calvario
+                </h4>
+                <p class="text-sm text-slate-400">Una comunidad de fe comprometida con la verdad bíblica, proclamando el evangelio en amor y santidad.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Enlaces Útiles</h4>
+                <div class="grid grid-cols-2 gap-2 text-sm">
+                    <a href="#inicio" class="hover:text-accent-amber transition">Inicio</a>
+                    <a href="#servicios" class="hover:text-accent-amber transition">Servicios</a>
+                    <a href="#ministerios" class="hover:text-accent-amber transition">Ministerios</a>
+                    <a href="#contacto" class="hover:text-accent-amber transition">Contacto</a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4 font-sans">Boletín Semanal</h4>
+                <p class="text-xs text-slate-400 mb-3">Únete por WhatsApp para recibir lecturas, avisos y enlaces de las transmisiones semanales.</p>
+                <a href="https://wa.me/+584125218718" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-4 py-2 rounded-xl text-xs transition">
+                    <i class="fa-brands fa-whatsapp"></i> Unirse al Grupo Oficial
+                </a>
+            </div>
+        </div>
+
+        <div class="bg-black/40 py-4 px-4 text-center text-xs text-slate-500 border-t border-slate-900">
+            <p>&copy; 2026 Iglesia Bautista El Calvario. Proclamando la verdad eterna.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts Interactivos para el Menú, Carrusel y Formulario -->
+    <script>
+        // 1. Menú Móvil Desplegable
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            if (isHidden) {
+                mobileMenu.classList.remove('hidden');
+                mobileMenuBtn.innerHTML = '<i class="fa-solid fa-xmark text-2xl"></i>';
+            } else {
+                mobileMenu.classList.add('hidden');
+                mobileMenuBtn.innerHTML = '<i class="fa-solid fa-bars text-2xl"></i>';
+            }
+        });
+
+        // Cerrar menú al presionar un enlace
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileMenuBtn.innerHTML = '<i class="fa-solid fa-bars text-2xl"></i>';
+            });
+        });
+
+        // 2. Controladores de Carrusel Interactivo
+        const slides = document.querySelectorAll('.carousel-item');
+        const dots = document.querySelectorAll('.carousel-dot');
+        const nextBtn = document.getElementById('carouselNext');
+        const prevBtn = document.getElementById('carouselPrev');
+        let currentSlide = 0;
+        let slideInterval;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.add('opacity-0');
+                slide.classList.remove('opacity-100');
+                dots[i].classList.replace('opacity-100', 'opacity-50');
+            });
+            slides[index].classList.remove('opacity-0');
+            slides[index].classList.add('opacity-100');
+            dots[index].classList.replace('opacity-50', 'opacity-100');
+            currentSlide = index;
+        }
+
+        function nextSlide() {
+            let nextIndex = (currentSlide + 1) % slides.length;
+            showSlide(nextIndex);
+        }
+
+        function prevSlide() {
+            let prevIndex = (currentSlide - 1 + slides.length) % slides.length;
+            showSlide(prevIndex);
+        }
+
+        // Eventos
+        nextBtn.addEventListener('click', () => {
+            nextSlide();
+            resetTimer();
+        });
+
+        prevBtn.addEventListener('click', () => {
+            prevSlide();
+            resetTimer();
+        });
+
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                showSlide(index);
+                resetTimer();
+            });
+        });
+
+        // Soporte táctil / Swipe
+        let touchStartX = 0;
+        let touchEndX = 0;
+        const carouselContainer = document.querySelector('#inicio .relative');
+        
+        carouselContainer.addEventListener('touchstart', e => {
+            touchStartX = e.changedTouches[0].screenX;
+        }, false);
+        
+        carouselContainer.addEventListener('touchend', e => {
+            touchEndX = e.changedTouches[0].screenX;
+            handleSwipe();
+        }, false);
+        
+        function handleSwipe() {
+            if (touchEndX < touchStartX - 50) {
+                nextSlide();
+                resetTimer();
+            }
+            if (touchEndX > touchStartX + 50) {
+                prevSlide();
+                resetTimer();
+            }
+        }
+
+        // Temporizador de desplazamiento automático
+        function startTimer() {
+            slideInterval = setInterval(nextSlide, 6000);
+        }
+
+        function resetTimer() {
+            clearInterval(slideInterval);
+            startTimer();
+        }
+
+        // Iniciar en la carga del documento
+        window.onload = function() {
+            startTimer();
+        };
+
+        // 3. Formulario de Contacto Dinámico
+        const contactForm = document.getElementById('contactForm');
+        const formFeedback = document.getElementById('formFeedback');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const contactInfo = document.getElementById('contact_info').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+
+            // Simular envío exitoso sin romper la experiencia
+            formFeedback.classList.remove('hidden', 'bg-red-100', 'text-red-800', 'bg-green-100', 'text-green-800');
+            formFeedback.classList.add('bg-green-100', 'text-green-800');
+            formFeedback.innerHTML = `<i class="fa-solid fa-circle-check"></i> <strong>¡Enviado con éxito!</strong> Gracias ${name}. Hemos recibido tu petición para "${subject}". Nos pondremos en contacto contigo lo antes posible.`;
+
+            // Resetear Formulario
+            contactForm.reset();
+
+            // Desaparecer mensaje de confirmación después de 8 segundos
+            setTimeout(() => {
+                formFeedback.classList.add('hidden');
+            }, 8000);
+        });
+    </script>
+</body>
+</html>
